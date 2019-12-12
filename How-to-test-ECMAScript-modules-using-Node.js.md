@@ -1,4 +1,10 @@
-If you're working with ES Modules, your test file will look more like this (use `import` and `export default` instead of `require` and `module.exports`).
+Install [esm-runner](https://github.com/test-runner-js/esm-runner).
+
+```js
+$ npm install --save-dev esm-runner
+```
+
+Typical ESM test file example.
 
 ```js
 import TestRunner from 'test-runner'
@@ -23,7 +29,7 @@ tom.test('REST API should return the current todo item', async function () {
 export default tom
 ```
 
-To run these tests you would need [esm-runner](https://github.com/test-runner-js/esm-runner). This runner is identical to test-runner with the one difference that it supports ECMAScript Modules (ESM).
+Run the tests using [esm-runner](https://github.com/test-runner-js/esm-runner). This runner is identical to test-runner with the one difference that it supports ECMAScript Modules (ESM).
 
 ```
 $ npx esm-runner test.mjs
