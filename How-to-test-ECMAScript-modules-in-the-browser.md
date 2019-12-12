@@ -1,5 +1,10 @@
-To run our test file in the browser we need to make a couple of adjustments. Instead of Node's `assert` we use chai. Also, there is no need to load `node-fetch` since `fetch` is built into the browser.
+Install [web-runner](https://github.com/test-runner-js/web-runner).
 
+```
+$ npm install --save-dev @test-runner/web
+```
+
+Typical web test file example.
 
 ```js
 import Tom from 'test-object-model'
@@ -22,17 +27,17 @@ tom.test('REST API should return the current todo item', async function () {
 })
 
 export default tom
-````
+```
 
-Run the tests in Chromium using web-runner.
+Run the tests using [web-runner](https://github.com/test-runner-js/web-runner). This runner is identical to test-runner with the one difference that it runs the tests in Chromium rather than Node.js.
 
 ```
-$ web-runner browser.mjs
+$ npx web-runner test.mjs
 
 Start: 2 tests loaded
 
-✓ browser Math.random() should return a number between 0 and 1 3.7ms
-✓ browser REST API should return the current todo item 122.0ms
+✓ synopsis Math.random() should return a number between 0 and 1
+✓ synopsis REST API should return the current todo item
 
-Completed in 134ms. Pass: 2, fail: 0, skip: 0.
+Completed in 199ms. Pass: 2, fail: 0, skip: 0.
 ```
