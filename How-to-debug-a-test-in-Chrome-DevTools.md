@@ -15,3 +15,4 @@ Assumes test-runner is installed.
 
 1. Open Google Chrome and navigate to [chrome://inspect/](chrome://inspect/).
 1. In the "Remote Target" section, click "Inspect" on the test-runner target.
+1. In DevTools, click "run" to start test-runner. Execution will pause at the `debugger` statement.
