@@ -1,4 +1,4 @@
-Assumes test-runner is installed.
+Assumes test-runner is installed and you are in the project folder.
 
 1. Place a `debugger` statement in your test:
 
